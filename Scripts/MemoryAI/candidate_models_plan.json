@@ -1,0 +1,132 @@
+{
+  "backup": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Saved\\RoomGenerationFixBackup_20261014_204602",
+  "groups": [
+    {
+      "original_folder": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122054Z-1-001",
+      "label": "Candidates_Zombies",
+      "files": [
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122054Z-1-001\\FBX\\Zombie.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Zombies\\Zombie.fbx",
+          "sha256": "203d76f29b12c58529ab6bdf8d3b414b869e9858b2c25f9f9ea5f161ae90349e"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122054Z-1-001\\FBX\\ZombieSmooth.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Zombies\\ZombieSmooth.fbx",
+          "sha256": "729b230ef7e91403196fa3baed17f722d1fc7d2a9b105c0ba20f9d6349238497"
+        }
+      ]
+    },
+    {
+      "original_folder": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001",
+      "label": "Candidates_Monsters",
+      "files": [
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Alien.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Alien.fbx",
+          "sha256": "c251320a0eb4003bcb41ff68198ffd80272e678e87e2e14a092dd07481fbb5d4"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Alien_Tall.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Alien_Tall.fbx",
+          "sha256": "efb22eb5775684058e601e54c7f0f3ed6cb34d27dbfa2aa194c7908e7960900f"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Bat.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Bat.fbx",
+          "sha256": "2d7777d3d1dda4e73e55d6129a4181ac8a4147db522ae61a2997d799a245331b"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Bee.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Bee.fbx",
+          "sha256": "0b27888c6923a207ce450a66a0b53bd4a55cd6ae5a95f947cd361cf3f6ac71b5"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Cactus.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Cactus.fbx",
+          "sha256": "9772c559c48e34d77b85d679cb589aa20fadf8116bed4f998ca394b4789ca7f4"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Chicken.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Chicken.fbx",
+          "sha256": "ed3d493841e2a319c2e37198d862e189ae64aff29a87e602ef347a319ace42d4"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Crab.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Crab.fbx",
+          "sha256": "3fc5f47b6c1aa568352ca87ddb12302227ee074a44e0a647f20599be4f6617ca"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Cthulhu.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Cthulhu.fbx",
+          "sha256": "76bf5f67546f7ded44a69f62ee952eeecb13cfb5397fafecbaeb89ff0784242a"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Cyclops.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Cyclops.fbx",
+          "sha256": "c0a770c692599972de08f3810361c67bed67042a5de5eff91e30dea5b255cefa"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Deer.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Deer.fbx",
+          "sha256": "cf91481335d697a0c03b11da517814bb7c4396ece1505c93d21f70a403d27f25"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Demon.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Demon.fbx",
+          "sha256": "ef59ec9c9f34c7080d1fcfe45d34b3b74643bbad6267f401104bc49d63522c6a"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Ghost.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Ghost.fbx",
+          "sha256": "bb8b3bc9a8407422dbce3a46ca42527e609e747e3e94893554d07740c5562358"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\GreenDemon.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\GreenDemon.fbx",
+          "sha256": "e8c820f3c886fa858b54d4e2060554ffe350ea8b110b78f1529a7d5122db8279"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Mushroom.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Mushroom.fbx",
+          "sha256": "8882f419e86151de2de10c7f5e31d2742bb7d9030be53a036bbc6930cf793f7f"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Panda.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Panda.fbx",
+          "sha256": "621d8129daf7366a5d40008162beebeafb309a286567b097ba3894aaae8e4354"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Penguin.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Penguin.fbx",
+          "sha256": "bf25387864830e14bf898a90ca40589819ba7867ff7e36a5425a801f04d891f6"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Pig.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Pig.fbx",
+          "sha256": "b8f6803dfafee1a13e54db9629518652f069f0e211de9182c3ddd8eae42753f6"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Skull.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Skull.fbx",
+          "sha256": "8daed8dc2c14b699bfa9f714d0e114883a784ae76805a5fe6d662d823e2537ee"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Tree.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Tree.fbx",
+          "sha256": "e416a618234f14d867d0314a8349bb4a34ef07f87b30945393dfd7b489785f0a"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\YellowDragon.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\YellowDragon.fbx",
+          "sha256": "71a9e7e853a56f21b744c9be02681fef934c2e85b5a71c95b9953067f729d9a6"
+        },
+        {
+          "source": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\FBX-20261014T122153Z-1-001\\FBX\\Yeti.fbx",
+          "target": "D:\\workplace\\Unreal Engine Projects\\SD5990\\PCG1\\PCG1\\Content/WJYcomponent/MemoryAI\\SourceModels\\Candidates_Monsters\\Yeti.fbx",
+          "sha256": "0856fed745c441365118ea4ddd7c91a5f6abf1aace6a21404eb7e3ff06a26c4b"
+        }
+      ]
+    }
+  ]
+}
